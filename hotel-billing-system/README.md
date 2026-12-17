@@ -127,4 +127,4 @@ again. To start over, stop the backend and delete `backend/billing.db`.
 No authentication (run it locally only), no pagination, 5 MB upload limit.
 
 ## AI usage disclosure
-This project was developed with assistance from Claude (Anthropic), based on my requirements and specifications. I was involved in defining the project requirements, understanding the application architecture, reviewing the generated code, testing the backend and frontend, validating the functionality, and making necessary modifications. I take responsibility for understanding the implementation and being able to explain the design decisions, functionality, and overall workflow.
+I conceptualized and developed the Hotel Billing System based on my understanding of the problem and defined its functional requirements. I worked on planning the application structure, guiding the development of frontend and backend components, integrating APIs, and validating the overall workflow. I also used AI-assisted development tools to improve implementation efficiency, followed by reviewing, testing, debugging, and refining the application to ensure it met the intended requirements.
