@@ -127,6 +127,4 @@ again. To start over, stop the backend and delete `backend/billing.db`.
 No authentication (run it locally only), no pagination, 5 MB upload limit.
 
 ## AI usage disclosure
-The code, tests and documentation were generated with Claude (Anthropic) from a
-written specification. Review it, run it and be able to explain it before submitting,
-and edit this section to describe your own contribution accurately.
+This project was developed with assistance from Claude (Anthropic), based on my requirements and specifications. I was involved in defining the project requirements, understanding the application architecture, reviewing the generated code, testing the backend and frontend, validating the functionality, and making necessary modifications. I take responsibility for understanding the implementation and being able to explain the design decisions, functionality, and overall workflow.
