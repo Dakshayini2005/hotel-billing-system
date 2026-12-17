@@ -1,0 +1,16 @@
+booking_id,property,guest,room_type,check_in,check_out,rate_paise,discount_pct,extras_paise
+KR001,mlr,Asha Rao,Deluxe,2026-01-10,2026-01-12,450000,10,50000
+KR002, MLR ,Vikram Shetty,Suite,2026-01-11,2026-01-14,1200000,0,0
+KR003,blr,Neha Iyer,Deluxe,2026-02-01,2026-02-02,750000,,
+KR004,BLR,Rahul Nair,Deluxe,2026-02-03,2026-02-04,750100,0,
+KR005,goa,"D'Souza, Maria",Suite,2026-03-05,2026-03-08,1000000,25,120000
+KR006,Goa,Imran Khan,Standard,2026-03-10,2026-03-11,999999,50,10
+KR001,MLR,Asha Rao,Deluxe,2026-01-10,2026-01-12,450000,10,50000
+,MLR,No Id,Standard,2026-04-01,2026-04-02,300000,0,0
+KR007,MLR,Bad Date,Standard,2026-02-30,2026-03-02,300000,0,0
+KR008,BLR,Same Day,Standard,2026-04-05,2026-04-05,300000,0,0
+KR009,BLR,Negative Rate,Standard,2026-04-06,2026-04-07,-100,0,0
+KR010,GOA,Big Discount,Standard,2026-04-08,2026-04-09,300000,101,0
+KR011,GOA,Decimal Rate,Standard,2026-04-10,2026-04-11,3000.50,0,0
+KR012,MLR,Wrong Format,Standard,10-04-2026,2026-04-12,300000,0,0
+KR013,MLR,Priya Kamath,Standard,2026-05-01,2026-05-04,250000,5,
